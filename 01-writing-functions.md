@@ -196,7 +196,7 @@ def resample_burst_stats(df: pd.DataFrame, freq: str = "900s") -> pd.DataFrame:
     ...
 ```
 
-We're using the NumPy docstring style here since it's common in scientific
+We're using the Pandas docstring style here since it's common in scientific
 Python, but the important content is the same regardless of style: what the
 function does, what each argument means, and what comes back.
 
@@ -230,7 +230,7 @@ extracted, type-hinted, and documented, alongside the already-clean
 ::::::::::::::::::::::::::::::::::::: keypoints
 
 - Extract a function when you find yourself repeating logic, not just to look tidy
-- Prefer returning values over printing them, so functions can be composed
+- Prefer returning values over printing them
 - Type hints document expected input/output types for editors and readers
 - A docstring documents purpose, parameters, and return value. Its often best to write it as part of writing the function, not as an afterthought
 
