@@ -30,7 +30,7 @@ a colleague, or use from a notebook anywhere else on your machine.
 For that, the package needs a proper home:
 
 ```text
-gi01sumo-mooring-tools/
+mooring-tools/
 ├── .gitignore
 ├── .python-version
 ├── LICENSE
