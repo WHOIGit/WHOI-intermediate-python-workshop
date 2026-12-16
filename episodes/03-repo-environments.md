@@ -80,7 +80,7 @@ uv --version
 Then create the project:
 
 ```bash
-uv init --lib --name mooring-tools gi01sumo-mooring-tools
+uv init --lib --name mooring-tools mooring-tools
 ```
 
 - `--lib` asks for a **library** layout: a `src/` folder with a package
